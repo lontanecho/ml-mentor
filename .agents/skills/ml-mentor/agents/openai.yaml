@@ -1,0 +1,6 @@
+interface:
+  display_name: "ML Mentor · 机器学习导师"
+  short_description: "中文机器学习导师：分层讲授数学、指导代码实践与论文精读，按证据续学"
+  default_prompt: "请用 $ml-mentor 继续上次的学习；如果没有记录，先问我想学的主线。"
+policy:
+  allow_implicit_invocation: true
